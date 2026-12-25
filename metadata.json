@@ -1,0 +1,6 @@
+{
+  "name": "محاكي انتقال طائرات الـ VTOL التفاعلي",
+  "description": "محاكي ثلاثي الأبعاد تفاعلي يشرح هندسة وفيزياء انتقال درون الإقلاع والهبوط العمودي (Tilt-Rotor VTOL) من الطيران العمودي إلى الطيران الأفقي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
